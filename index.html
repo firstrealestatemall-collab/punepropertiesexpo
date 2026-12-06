@@ -6,10 +6,10 @@
     <!-- Content Security Policy allowing Google Analytics & GTM -->
     <meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; connect-src 'self' https://api.web3forms.com https://*.google.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; img-src 'self' data: https:; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://*.google-analytics.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com;">
     <!-- Publication / Last Modified Date for Search Engines & LLMs -->
-    <meta name="date" content="2026-10-30" />
+    <meta name="date" content="2026-12-06" />
     <!-- Primary Meta Tags -->
-    <title>Pune Property Expo on 31st Oct and 01st Nov 2026</title>
-    <meta name="description" content="Pune Property Expo 2026 on Oct 31 & Nov 1. Explore 200+ projects by 60+ top developers with spot discounts & zero brokerage. Get free pass!">
+    <title>Pune Property Expo on 19th and 20th Dec 2026</title>
+    <meta name="description" content="Pune Property Expo 2026 on 19th and 20th Dec 2026. Explore 200+ projects by 60+ top developers with spot discounts & zero brokerage. Get free pass!">
     <link rel="canonical" href="https://www.punepropertiesexpo.in/" />
     
     <!-- Font Awesome CDN -->
@@ -64,7 +64,7 @@
                 "@id": "https://www.punepropertiesexpo.in/#webpage",
                 "url": "https://www.punepropertiesexpo.in/",
                 "name": "Pune Property Expo 2026",
-                "description": "Official event portal for Pune Property Expo 2026 hosted by The Real Estate Mall.",
+                "description": "Official event portal for Pune Property Expo 2026 on 19th and 20th December 2026 hosted by The Real Estate Mall.",
                 "speakable": {
                     "@type": "SpeakableSpecification",
                     "cssSelector": [".ai-summary-box p", ".section-header p"]
@@ -88,8 +88,8 @@
                 "@type": "Event",
                 "@id": "https://www.punepropertiesexpo.in/#event",
                 "name": "Pune Property Expo 2026",
-                "startDate": "2026-10-31T10:00:00+05:30",
-                "endDate": "2026-11-01T20:00:00+05:30",
+                "startDate": "2026-12-19T10:00:00+05:30",
+                "endDate": "2026-12-20T20:00:00+05:30",
                 "eventStatus": "https://schema.org/EventScheduled",
                 "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
                 "location": {
@@ -102,14 +102,14 @@
                         "addressCountry": "IN"
                     }
                 },
-                "description": "Explore 200+ projects and 60+ top developers with exclusive spot discounts.",
+                "description": "Pune Property Expo on 19th and 20th December 2026. Explore 200+ projects and 60+ top developers with exclusive spot discounts.",
                 "organizer": { "@id": "https://www.punepropertiesexpo.in/#organization" },
                 "offers": {
                     "@type": "Offer",
                     "price": "0",
                     "priceCurrency": "INR",
                     "availability": "https://schema.org/InStock",
-                    "validFrom": "2026-01-01",
+                    "validFrom": "2026-12-06",
                     "url": "https://www.punepropertiesexpo.in/"
                 }
             },
@@ -122,7 +122,7 @@
                         "name": "When is the Pune Property Expo 2026?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "The expo takes place on 31st Oct and 01st Nov 2026, running from 10:00 AM to 8:00 PM."
+                            "text": "The expo takes place on 19th and 20th December 2026, running from 10:00 AM to 8:00 PM."
                         }
                     },
                     {
@@ -289,10 +289,10 @@
         /* Responsive Behavior */
         @media (max-width: 900px) {
             .desktop-nav {
-                display: none; /* Hides desktop links when space is restricted */
+                display: none;
             }
             .menu-toggle {
-                display: block; /* Shows 3-line bar icon */
+                display: block;
             }
             .header-btn {
                 white-space: nowrap;
@@ -583,23 +583,23 @@
 
         /* Carousel Navigation Buttons */
         .nav-btn {
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        width: 42px;
-        height: 42px;
-        border-radius: 50%;
-        background: #ffffff; /* Contrast background */
-        color: #000000;    /* Dark arrow color */
-        border: 1px solid var(--border-card);
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        cursor: pointer;
-        z-index: 10;
-        transition: all 0.2s ease;
-    }
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: #ffffff;
+            color: #000000;
+            border: 1px solid var(--border-card);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 10;
+            transition: all 0.2s ease;
+        }
 
         .nav-btn:hover {
             background: #cbcbcbdb;
@@ -615,16 +615,11 @@
             }
         }
 
-        /* 1. Hide left/right review navigation buttons on mobile screens */
         @media (max-width: 900px) {
             .nav-btn.left,
             .nav-btn.right {
                 display: none !important;
             }
-        }
-
-        /* 2. Hide top navigation bar items on mobile devices */
-        @media (max-width: 900px) {
             .desktop-nav {
                 display: none !important;
             }
@@ -651,12 +646,9 @@
             -webkit-overflow-scrolling: touch;
             scrollbar-width: thin;
             scrollbar-color: var(--gold-primary) var(--bg-card);
-            
-            /* Center cards when total width is less than container width */
             justify-content: left; 
         }
 
-        /* Ensure proper left alignment when overflowing/scrolling on mobile */
         @media (max-width: 850px) {
             .video-slider {
                 justify-content: flex-start;
@@ -695,7 +687,6 @@
             border-color: var(--gold-primary);
         }
 
-        /* 9:16 Aspect Ratio Container for Video/Reels */
         .video-wrapper {
             position: relative;
             width: 100%;
@@ -1044,15 +1035,12 @@
 
         /* Mobile Optimization & Responsive Rules */
         @media (max-width: 768px) {
-            /* Header Adjustments */
             header {
                 padding: 12px 5%;
             }
             .logo {
                 font-size: 1.05rem;
             }
-        
-            /* Hero Section Scaling */
             .hero {
                 padding: 120px 5% 50px;
             }
@@ -1083,31 +1071,25 @@
                 width: 100%;
                 text-align: center;
             }
-        
-            /* Section Headers */
             .section-header h2 {
                 font-size: 1.8rem;
             }
             .section-header p {
                 font-size: 0.9rem;
             }
-        
-            /* Video Reel Section (9:16 Mobile Viewport) */
             .video-section {
                 padding: 50px 4%;
             }
             .video-slider {
-                justify-content: flex-start; /* Enables smooth scrolling on mobile */
+                justify-content: flex-start;
                 gap: 14px;
                 padding-left: 10px;
                 padding-right: 10px;
             }
             .video-card {
-                flex: 0 0 78vw; /* Takes optimal width on mobile screen */
+                flex: 0 0 78vw;
                 max-width: 280px;
             }
-        
-            /* Form Optimizations */
             .form-section {
                 padding: 50px 4%;
             }
@@ -1116,10 +1098,8 @@
             }
             .form-group input, 
             .form-group select {
-                font-size: 16px; /* Prevents auto-zoom on iOS Safari */
+                font-size: 16px;
             }
-        
-            /* Floating Contact Buttons */
             .whatsapp-float, .phone-float {
                 width: 50px;
                 height: 50px;
@@ -1135,7 +1115,7 @@
                 font-size: 1.85rem;
             }
             .stats-grid {
-                grid-template-columns: repeat(2, 1fr); /* 2 columns on small phones */
+                grid-template-columns: repeat(2, 1fr);
                 gap: 12px;
             }
             .stat-card {
@@ -1242,22 +1222,22 @@
     <div class="hero-wrapper">
         <section class="hero">
             <!-- 1. Event Badge -->
-            <span class="event-badge">UPCOMING EXPO: 31st Oct and 01st Nov 2026</span>
+            <span class="event-badge">UPCOMING EXPO: 19th and 20th December 2026</span>
             
             <!-- 2. Primary Heading -->
             <h1>Explore Your Dream Property <br><span>Under One Roof</span></h1>
             
-            <!-- 3. Price Highlight Tag (Cleaned Wrapper) -->
+            <!-- 3. Price Highlight Tag -->
             <div class="price-highlight-tag">Flats Starting From ₹70 Lakhs to ₹30 Cr</div>
 
-            <!-- 5. AI Direct Answer / Summary Box (Positioned Before Buttons) -->
+            <!-- 5. AI Direct Answer / Summary Box -->
             <div class="ai-summary-box" style="background: rgba(212, 175, 55, 0.08); backdrop-filter: blur(5px); padding: 14px 18px; border-radius: 10px; margin: 0 auto 25px auto; max-width: 700px; text-align: center;">
             <p style="margin: 0; font-size: 0.9rem; line-height: 1.5; color: var(--text-heading);">
-                <strong>Pune Property Expo 2026 is</strong> a free two-day real estate exhibition hosted by The Real Estate Mall on 31st Oct & 01st Nov at Baner and Kharadi hubs. The event features 200+ residential and commercial properties by 60+ top developers, offering spot booking discounts, zero brokerage, and instant bank approvals.
+                <strong>Pune Property Expo 2026 is</strong> a free two-day real estate exhibition hosted by The Real Estate Mall on 19th and 20th December 2026 at Baner and Kharadi hubs. The event features 200+ residential and commercial properties by 60+ top developers, offering spot booking discounts, zero brokerage, and instant bank approvals.
             </p>
             </div>
 
-            <!-- 6. Action Call-to-Action Buttons (At the Bottom for Higher Conversion) -->
+            <!-- 6. Action Call-to-Action Buttons -->
             <div class="hero-btns">
                 <a href="#register" class="btn-gold">Claim Free VIP Entry</a>
                 <a href="#hubs" class="btn-outline">View Expo Venues</a>
@@ -1265,7 +1245,7 @@
         </section>
     </div>
 
-        <!-- Stats Grid -->
+    <!-- Stats Grid -->
     <section class="stats-section">
         <div class="stats-grid">
             <div class="stat-card">
@@ -1294,7 +1274,7 @@
     <!-- Photo Gallery - Small Stall Photos Moving Left in Infinite Loop -->
     <section id="gallery" class="gallery-section">
         <div class="section-header">
-                <h2>Glimpses From Our Recent Expo</h2>
+            <h2>Glimpses From Our Recent Expo</h2>
             <p>Stalls & Exhibition Highlights</p>
         </div>
 
@@ -1317,7 +1297,6 @@
                 <div class="gallery-item"><img src="real-estate-mall-pune-paranjape-blue-ridge-property-expo.webp" alt="Developer Stall 14" width="400" height="300" loading="lazy"></div>
                 <div class="gallery-item"><img src="real-estate-mall-pune-property-advisor-client-consultation.webp" alt="Developer Stall 15" width="400" height="300" loading="lazy"></div>
                 <div class="gallery-item"><img src="real-estate-mall-pune-roshan-realty-property-consultation.webp" alt="Developer Stall 16" width="400" height="300" loading="lazy"></div>
-               
 
                 <!-- Duplicated Set for Seamless Looping -->
                 <div class="gallery-item"><img src="destiny-developers-swamikunj-residency-consultation-real-estate-mall-pune.webp" alt="Developer Stall 1" width="400" height="300" loading="lazy"></div>
@@ -1353,7 +1332,6 @@
             </button>
 
             <div class="reviews-container" id="reviewsContainer">
-                
                 <!-- Review 1 -->
                 <div class="review-card">
                     <svg class="google-icon-svg" viewBox="0 0 24 24">
@@ -1543,7 +1521,6 @@
                     <div class="stars">★★★★★</div>
                     <p class="review-body">Transparent discussions and unbiased guidance by The Real Estate Mall advisors. Helped us narrow down our options quickly.</p>
                 </div>
-
             </div>
 
             <button class="nav-btn right" id="nextReview" aria-label="Next Review">
@@ -1575,7 +1552,6 @@
 
         <div class="video-slider-container">
             <div class="video-slider">
-
                 <div class="video-card">
                     <div class="video-wrapper">
                         <video controls preload="none" poster="testimonial8.webp" playsinline>
@@ -1596,7 +1572,7 @@
                     <p>How Friendly Guidance Simplified Her Home Purchase</p>
                 </div>
 
-                 <div class="video-card">
+                <div class="video-card">
                     <div class="video-wrapper">
                         <video controls preload="none" poster="testimonial9.webp" playsinline>
                             <source src="testimonial9.mp4" type="video/mp4">
@@ -1646,7 +1622,6 @@
                     <p>Exploring Dubai Projects</p>
                 </div>
 
-
                 <div class="video-card">
                     <div class="video-wrapper">
                         <video controls preload="none" poster="testimonial4.webp" playsinline>
@@ -1666,7 +1641,6 @@
                     </div>
                     <p>Sharing The Experience with TREM EXPO</p>
                 </div>
-
             </div>
 
             <div class="swipe-hint">
@@ -1674,7 +1648,6 @@
             </div>
         </div>
     </section>
-
 
     <!-- Strategic Hubs Section -->
     <section id="hubs" class="hubs-section">
@@ -1768,13 +1741,12 @@
     <section id="register" class="form-section">
         <div class="section-header">
             <h2>Your Premium Property Journey Starts Here</h2>
-            <p>Register below for your Free VIP Pass for 31st Oct & 01st Nov.</p>
+            <p>Register below for your Free VIP Pass for 19th and 20th December 2026.</p>
         </div>
 
         <div class="form-container">
             <form action="https://api.web3forms.com/submit" method="POST">
                 <input type="hidden" name="access_key" value="61b04dd4-29f0-493e-9b26-4b5f236b86d3"> 
-                <!-- Updated with id="form-subject" -->
                 <input type="hidden" name="subject" id="form-subject" value="New Pune Property Expo VIP Lead">
 
                 <div class="form-group">
@@ -1821,8 +1793,8 @@
         </div>
     </section>
     </main>
+
     <!-- Footer -->
-    <!-- Enhanced Footer with Internal Links -->
     <footer>
         <p>&copy; 2026 Organized by <a href="https://www.realestatemallindia.com/" target="_blank" rel="noopener">The Real Estate Mall Official Portal</a>. All rights reserved.</p>
         <p style="margin-top: 6px;">
@@ -1838,7 +1810,7 @@
 
         <div class="legal-disclaimer">
             <p><strong>MahaRERA Reg No:</strong> A041262500652 </p>
-            <p>Disclaimer: This landing page is managed by <strong>The Real Estate Mall</strong> to promote projects participating in the Pune Property Expo 2026. All developer logos, project details, and images are used for representation purposes as event partners. Prices and offers are subject to change according to developer/MahaRERA guidelines.</p>
+            <p>Disclaimer: This landing page is managed by <strong>The Real Estate Mall</strong> to promote projects participating in the Pune Property Expo 2026 on 19th and 20th December 2026. All developer logos, project details, and images are used for representation purposes as event partners. Prices and offers are subject to change according to developer/MahaRERA guidelines.</p>
         </div>
     </footer>
 
@@ -1883,7 +1855,6 @@
 
         menuToggle.addEventListener('click', () => {
             mobileNav.classList.toggle('active');
-            // Toggle icon between hamburger and close 'X' icon
             const icon = menuToggle.querySelector('i');
             if (mobileNav.classList.contains('active')) {
                 icon.classList.remove('fa-bars');
@@ -1899,19 +1870,6 @@
             const icon = menuToggle.querySelector('i');
             icon.classList.remove('fa-xmark');
             icon.classList.add('fa-bars');
-        }
-        
-        function openModal(id) {
-        document.getElementById(id).style.display = 'flex';
-        }
-        function closeModal(id) {
-            document.getElementById(id).style.display = 'none';
-        }
-        // Close popup when clicking on the dark backdrop
-        window.onclick = function(event) {
-            if (event.target.classList.contains('modal-overlay')) {
-                event.target.style.display = 'none';
-            }
         }
     </script>
     
@@ -1948,7 +1906,6 @@
     
           const formData = new FormData(form);
           
-          // Optional: append tracking details into email body text
           formData.append('Traffic_Source', utmSource || 'Direct/Organic');
           formData.append('Google_Click_ID', gclid || 'None');
     
@@ -1962,13 +1919,13 @@
           .then(response => response.json())
           .then(data => {
             if (data.success) {
-              // Push SUCCESS event to dataLayer only on verified lead creation[cite: 10]
+              // Push SUCCESS event to dataLayer only on verified lead creation
               window.dataLayer = window.dataLayer || [];
               window.dataLayer.push({
                 'event': 'pune_expo_lead_submitted'
               });
     
-              alert('Thank you! Your VIP Pass registration was successful.');[cite: 10]
+              alert('Thank you! Your VIP Pass registration was successful.');
               form.reset();
             } else {
               alert('Submission error: ' + (data.message || 'Please verify your details and try again.'));
