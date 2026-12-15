@@ -56,86 +56,152 @@
 
     <!-- Structured Data (Schema.org) for Pune Property Expo 2026 -->
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@graph": [
+        {
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+        "@type": "Organization",
+        "@id": "https://www.realestatemallindia.com/#organization",
+        "name": "The Real Estate Mall",
+        "url": "https://www.realestatemallindia.com/",
+        "logo": "https://github.com/firstrealestatemall-collab/dubaipropertiesexpo/blob/main/The-Real-Estate-Map-India-logo.png?raw=true",
+        "telephone": "+91-8755887558",
+        "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "MahaRERA Registration No.",
+            "value": "A041262500652"
+        },
+        "sameAs": ["https://www.facebook.com/p/The-Real-Estate-Mall-61568886671524/", "https://www.instagram.com/the_real_estate_mall/?hl=en", "https://in.linkedin.com/company/the-real-estate-mall", "[YOUTUBE URL]"]
+        },
+        {
+        "@type": "RealEstateAgent",
+        "@id": "https://www.punepropertiesexpo.in/#venue-baner",
+        "name": "The Real Estate Mall, Baner",
+        "parentOrganization": { "@id": "https://www.realestatemallindia.com/#organization" },
+        "telephone": "+91-8755887558",
+        "image": "https://www.punepropertiesexpo.in/images/og-banner.webp",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2/2 Achalare House, Baner Road",
+            "addressLocality": "Pune",
+            "addressRegion": "Maharashtra",
+            "postalCode": "411069",
+            "addressCountry": "IN"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": "18.55804501017411", "longitude": "73.79305537318561" },
+        "hasMap": "https://maps.google.com/?q=The+Real+Estate+Mall+Baner+Pune",
+        "amenityFeature": [
+            { "@type": "LocationFeatureSpecification", "name": "Valet Parking", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "VIP Lounge", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Cafeteria", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Legal Desk", "value": true }
+        ]
+        },
+        {
+        "@type": "RealEstateAgent",
+        "@id": "https://www.punepropertiesexpo.in/#venue-kharadi",
+        "name": "The Real Estate Mall, Kharadi",
+        "parentOrganization": { "@id": "https://www.realestatemallindia.com/#organization" },
+        "telephone": "+91-8755887558",
+        "image": "https://www.punepropertiesexpo.in/images/og-banner.webp",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Nyati Plaza, Thite Nagar, Kharadi",
+            "addressLocality": "Pune",
+            "addressRegion": "Maharashtra",
+            "postalCode": "411014",
+            "addressCountry": "IN"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": "18.550453422659988", "longitude": "73.9377664447226" },
+        "hasMap": "https://maps.google.com/?q=The+Real+Estate+Mall+kharadi+Pune",
+        "amenityFeature": [
+            { "@type": "LocationFeatureSpecification", "name": "Ample Parking", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Live Seminars and Tech Demos", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Bank Assistance Desk", "value": true }
+        ]
+        },
+        {
+        "@type": "WebSite",
+        "@id": "https://www.punepropertiesexpo.in/#website",
+        "url": "https://www.punepropertiesexpo.in/",
+        "name": "Pune Property Expo",
+        "inLanguage": "en-IN",
+        "publisher": { "@id": "https://www.realestatemallindia.com/#organization" }
+        },
+        {
+        "@type": "WebPage",
+        "@id": "https://www.punepropertiesexpo.in/#webpage",
+        "url": "https://www.punepropertiesexpo.in/",
+        "name": "Pune Property Expo 2026 | 200+ Projects Under One Roof",
+        "description": "Pune Property Expo 2026 on 19th and 20th Dec 2026. Explore 200+ projects by 60+ top developers with spot discounts & zero brokerage. Get free pass!",
+        "inLanguage": "en-IN",
+        "isPartOf": { "@id": "https://www.punepropertiesexpo.in/#website" },
+        "about": { "@id": "https://www.punepropertiesexpo.in/#event" },
+        "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://www.punepropertiesexpo.in/images/og-banner.webp"
+        },
+        "dateModified": "2026-12-06"
+        },
+        {
+        "@type": "Event",
+        "@id": "https://www.punepropertiesexpo.in/#event",
+        "name": "Pune Property Expo 2026",
+        "description": "A free two-day real estate exhibition hosted by The Real Estate Mall at its Baner and Kharadi hubs, featuring 200+ residential and commercial properties by 60+ developers, spot booking discounts, zero brokerage and on-spot bank loan approvals.",
+        "url": "https://www.punepropertiesexpo.in/",
+        "image": ["https://www.punepropertiesexpo.in/images/og-banner.webp"],
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-20",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "isAccessibleForFree": true,
+        "inLanguage": "en-IN",
+        "location": [
+            { "@id": "https://www.punepropertiesexpo.in/#venue-baner" },
+            { "@id": "https://www.punepropertiesexpo.in/#venue-kharadi" }
+        ],
+        "organizer": { "@id": "https://www.realestatemallindia.com/#organization" },
+        "offers": {
+            "@type": "Offer",
+            "name": "Free VIP Entry Pass",
+            "price": "0",
+            "priceCurrency": "INR",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.punepropertiesexpo.in/#register"
+        },
+        "subEvent": [
             {
-                "@type": "WebPage",
-                "@id": "https://www.punepropertiesexpo.in/#webpage",
-                "url": "https://www.punepropertiesexpo.in/",
-                "name": "Pune Property Expo 2026",
-                "description": "Official event portal for Pune Property Expo 2026 on 19th and 20th December 2026 hosted by The Real Estate Mall.",
-                "speakable": {
-                    "@type": "SpeakableSpecification",
-                    "cssSelector": [".ai-summary-box p", ".section-header p"]
-                },
-                "about": { "@id": "https://www.punepropertiesexpo.in/#event" },
-                "publisher": { "@id": "https://www.punepropertiesexpo.in/#organization" }
+            "@type": "Event",
+            "name": "Pune Property Expo 2026 – Baner",
+            "startDate": "2026-12-19",
+            "endDate": "2026-12-20",
+            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            "eventStatus": "https://schema.org/EventScheduled",
+            "location": { "@id": "https://www.punepropertiesexpo.in/#venue-baner" }
             },
             {
-                "@type": "Organization",
-                "@id": "https://www.punepropertiesexpo.in/#organization",
-                "name": "The Real Estate Mall",
-                "url": "https://www.punepropertiesexpo.in/",
-                "logo": "https://www.punepropertiesexpo.in/The-Real-Estate-Map-India-logo.png",
-                "sameAs": [
-                    "https://www.facebook.com/therealestatemall",
-                    "https://www.instagram.com/therealestatemall",
-                    "https://www.linkedin.com/company/therealestatemall"
-                ]
-            },
-            {
-                "@type": "Event",
-                "@id": "https://www.punepropertiesexpo.in/#event",
-                "name": "Pune Property Expo 2026",
-                "startDate": "2026-12-19T10:00:00+05:30",
-                "endDate": "2026-12-20T20:00:00+05:30",
-                "eventStatus": "https://schema.org/EventScheduled",
-                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-                "location": {
-                    "@type": "Place",
-                    "name": "The Real Estate Mall Venues (Baner & Kharadi)",
-                    "address": {
-                        "@type": "PostalAddress",   
-                        "addressLocality": "Pune",
-                        "addressRegion": "MH",
-                        "addressCountry": "IN"
-                    }
-                },
-                "description": "Pune Property Expo on 19th and 20th December 2026. Explore 200+ projects and 60+ top developers with exclusive spot discounts.",
-                "organizer": { "@id": "https://www.punepropertiesexpo.in/#organization" },
-                "offers": {
-                    "@type": "Offer",
-                    "price": "0",
-                    "priceCurrency": "INR",
-                    "availability": "https://schema.org/InStock",
-                    "validFrom": "2026-12-06",
-                    "url": "https://www.punepropertiesexpo.in/"
-                }
-            },
-            {
-                "@type": "FAQPage",
-                "@id": "https://www.punepropertiesexpo.in/#faq",
-                "mainEntity": [
-                    {
-                        "@type": "Question",
-                        "name": "When is the Pune Property Expo 2026?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "The expo takes place on 19th and 20th December 2026, running from 10:00 AM to 8:00 PM."
-                        }
-                    },
-                    {
-                        "@type": "Question",
-                        "name": "What is the price range of properties featured at the expo?",
-                        "acceptedAnswer": {
-                            "@type": "Answer",
-                            "text": "Properties range from ₹70 Lakhs to ₹30 Crore across 200+ residential and commercial projects."
-                        }
-                    }
-                ]
+            "@type": "Event",
+            "name": "Pune Property Expo 2026 – Kharadi",
+            "startDate": "2026-12-19",
+            "endDate": "2026-12-20",
+            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            "eventStatus": "https://schema.org/EventScheduled",
+            "location": { "@id": "https://www.punepropertiesexpo.in/#venue-kharadi" }
             }
         ]
+        },
+        {
+        "@type": "VideoObject",
+        "@id": "https://www.punepropertiesexpo.in/#video-testimonial8",
+        "name": "How Courteous RMs Helped Him Finalize Projects in Minutes",
+        "description": "Visitor testimonial from the Pune Property Expo.",
+        "contentUrl": "https://www.punepropertiesexpo.in/testimonial8.mp4",
+        "thumbnailUrl": "https://raw.githubusercontent.com/firstrealestatemall-collab/punepropertiesexpo/refs/heads/main/testimonial7.webp",
+        "uploadDate": "[2026-12-15]",
+        "duration": "[PT0M45S]",
+        "publisher": { "@id": "https://www.realestatemallindia.com/#organization" }
+        }
+    ]
     }
     </script>
 
